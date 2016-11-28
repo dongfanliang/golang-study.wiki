@@ -1,3 +1,4 @@
+```
 package main
 
 import (
@@ -44,8 +45,6 @@ import (
  *  *Writer
  * }
  */
-
-```
 
 func main()  {
     // 1: 使用bufio.NewReader构造一个reader
